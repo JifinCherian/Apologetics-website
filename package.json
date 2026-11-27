@@ -1,0 +1,12 @@
+{
+  "name": "my-dynamic-site",
+  "version": "1.0.0",
+  "description": "Auto-rendering site from Markdown content files",
+  "scripts": {
+    "build": "node src/build.js",
+    "deploy": "echo 'Deploy via GitHub Actions'"
+  },
+  "dependencies": {
+    "marked": "^12.0.2"
+  }
+}
