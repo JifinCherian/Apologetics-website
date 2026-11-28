@@ -1,5 +1,5 @@
 {
-  "name": "my-dynamic-site",
+  "name": "faith-answers",
   "version": "1.0.0",
   "description": "Auto-rendering site from Markdown content files",
   "scripts": {
@@ -10,3 +10,4 @@
     "marked": "^12.0.2"
   }
 }
+
