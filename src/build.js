@@ -33,7 +33,7 @@ function parseFrontMatter(raw, filename) {
   const order = Number(fields.order);
   if (!Number.isInteger(order) || order < 1) throw new Error(`${filename}: order must be a positive integer`);
 
-  return { title: fields.title, category: fields.category, order, body };
+  return { title: fields.title, category: fields.category, order, published: fields.published !== 'false', body };
 }
 
 function slugify(text) {
@@ -99,7 +99,7 @@ const questions = files.map(file => {
     text: stripHtml(metadata.body),
     url: `questions/${slug}.html`,
   };
-}).sort((a, b) => a.order - b.order || a.title.localeCompare(b.title, 'en'));
+}).filter(question => question.published).sort((a, b) => a.order - b.order || a.title.localeCompare(b.title, 'en'));
 
 const slugs = new Set();
 for (const question of questions) {
