@@ -37,7 +37,7 @@ git commit -m "Add new question"
 git push origin main
 ```
 
-Within about a minute, the new question page will be live and searchable.
+Within a few minutes, the new question page will be live and searchable. The workflow is in `.github/workflows/deploy.yml`; it builds to `docs/` and publishes that folder with GitHub Pages.
 
 ## Folder structure
 
@@ -61,7 +61,7 @@ docs/                    # Generated output (served by GitHub Pages)
 1. Create a new repository on GitHub and push this code to the `main` branch.
 2. In your repo, go to **Settings → Pages**.
 3. Under **Build and deployment → Source**, select **GitHub Actions**.
-4. Push once to trigger the workflow. Your site will be live at `https://<your-username>.github.io/<repo-name>/`.
+4. Confirm that the default branch is `main`, then push to trigger the workflow. Your site will be live at `https://<your-username>.github.io/<repo-name>/`.
 
 ## Local development
 
@@ -70,4 +70,7 @@ npm install
 npm run build
 ```
 
-This generates HTML into `docs/`. Open `docs/index.html` in your browser to preview.
+This generates HTML into `docs/`, including a JSON search index. Run a local web server from `docs/` to preview search, since browsers block `fetch()` from a `file://` page.
+
+For example, if Python is installed, run `python -m http.server 8000 --directory docs` and open `http://localhost:8000/`.
+
