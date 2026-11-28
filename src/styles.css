@@ -200,6 +200,7 @@ body {
 }
 
 .category-chip {
+  font: inherit;
   font-size: 0.875rem;
   font-weight: 600;
   color: var(--color-primary);
@@ -209,9 +210,11 @@ body {
   background: rgba(15, 71, 97, 0.04);
   border-radius: 999px;
   transition: all var(--transition);
+  cursor: pointer;
 }
 
-.category-chip:hover {
+.category-chip:hover,
+.category-chip.active {
   background: var(--color-primary);
   color: #fff;
   border-color: var(--color-primary);
@@ -397,3 +400,4 @@ body {
   .container { padding: 0 1rem; }
   .question-card { padding: 1.25rem; }
 }
+
