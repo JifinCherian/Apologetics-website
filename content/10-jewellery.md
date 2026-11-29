@@ -2,6 +2,7 @@
 title: Where in the Bible does it say not to wear jewellery?
 category: Lifestyle
 order: 10
+published: false
 ---
 
 # Where in the Bible does it say not to wear jewellery?
