@@ -28,6 +28,7 @@ Your answer here...
 - `title` — the question (shown as page heading and search result)
 - `category` — topic grouping (e.g., Theology, Bible, Islam, Lifestyle)
 - `order` — controls sorting order on the homepage
+- `published` — optional; set to `false` to keep a question out of generated pages and search while retaining its Markdown source. Defaults to `true`.
 
 Then commit and push:
 
